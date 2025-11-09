@@ -1,0 +1,10 @@
+
+a. create 120 meaningful sentences with up to 50 word in each, 30 desc describing dogs behavior, 30 sentences describe cats behavior, 30 sentences describe fish behavior, 30 sentences describe human behavior.
+b. convert the sentences into tokens and into vectors. normalize the vectors
+c. present the sentences, tokens, vectors and normalized vectors
+d. run k-mean algorithm on the 120 sentences and separate them into 4 clusters (A,B,C,D), don't run the k-mean loop more than 10 times
+e. present the new clusters including the 120 sentences
+f. create new 40 meaningful sentences according to the mentioned behavior (dogs, cats, fish, human)
+g. run knn algorithm on the new 40 sentences and classify them according to the new clusters (A, B, C, D)
+f. present the clusters with the new 40 sentences including in them
+ 
